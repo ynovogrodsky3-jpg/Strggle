@@ -1,0 +1,65 @@
+index.html        ← Home
+shop.html         ← Shop
+product.html      ← Single product page
+cart.html         ← Cart
+about.html        ← About page
+contact.html      ← Contact page
+style.css         ← Styling for all pages
+script.js         ← Basic interactivity (cart, navigation)
+images/           ← Placeholder images<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Strglle - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <h1 class="logo">STRGLLE</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Struggle Made Stylish</h2>
+    <p>Discover the latest in streetwear and casual fits.</p>
+    <a href="shop.html" class="btn">Shop Now</a>
+  </section>
+
+  <section class="featured">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="images/product1.jpg" alt="Hoodie" />
+        <h3>Signature Hoodie</h3>
+        <p>$45</p>
+        <a href="product.html" class="btn">View</a>
+      </div>
+      <div class="product">
+        <img src="images/product2.jpg" alt="T-Shirt" />
+        <h3>Classic Tee</h3>
+        <p>$25</p>
+        <a href="product.html" class="btn">View</a>
+      </div>
+      <div class="product">
+        <img src="images/product3.jpg" alt="Cap" />
+        <h3>Logo Cap</h3>
+        <p>$15</p>
+        <a href="product.html" class="btn">View</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 STRGLLE. All rights reserved.</p>
+  </footer>
+</body>
+</html>
